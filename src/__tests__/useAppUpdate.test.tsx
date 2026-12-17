@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { act, renderHook } from "@testing-library/react";
+import { act, renderHook } from "./react-dom";
 import { useAppUpdate } from "../useAppUpdate";
 
 afterEach(() => {
